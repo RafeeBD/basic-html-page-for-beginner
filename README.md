@@ -1,4 +1,4 @@
-# HTML Beginner Practice - Class 1
+# HTML Beginner Practice -
 
 This is a basic HTML project designed for beginners learning web development.
 
